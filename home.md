@@ -4,6 +4,10 @@ All the information we have about the "THEY'RE COMING" ARG
 
 ## PAGES:
 
-  - [Cards](https://github.com/junk-shop/they-are-coming/wiki/cards) - List of all postcards found so far, plus additional information
+  - [Cards](https://github.com/junk-shop/they-are-coming/wiki/cards) - List of all postcards found so far, plus additional information.
 
-  - [Posters](https://github.com/junk-shop/they-are-coming/wiki/posters) - List of all posters found so far, plus additional information
+  - [Posters](https://github.com/junk-shop/they-are-coming/wiki/posters) - List of all posters found so far, plus additional information.
+
+  - [Phone Audio](https://github.com/junk-shop/they-are-coming/wiki/phone-call-audio) - All recordings of phone calls.
+
+  - [Working Threads](https://github.com/junk-shop/they-are-coming/wiki/Working-Threads) - A page for linking all the currently working threads.
