@@ -24,4 +24,4 @@ The US number can be traced to Roswell, New Mexico, while the UK number traces t
 There is a six-digit number located on each card that unique to each card design. The number is stylized with a comma, which can be used to interpret the number as an ordered pair. When all six numbers are plotted on a graph, a regular hexagon is formed.
 
 ### Glyph
-On the bottom right of each card there is a glyph that is unique to each card design. The typography is reminiscent of Arabic or Farsi, but no direct connection has been made to any other language than English. Based on the two poster designs that have been found, two of the glyphs are seen to be translated to the letters D and J. 
+On the bottom right of each card there is a glyph that is unique to each card design. The typography is reminiscent of Arabic or Farsi, but no direct connection has been made to any other language than English. Based on the [two poster designs](https://github.com/junk-shop/they-are-coming/wiki/posters) that have been found, two of the glyphs are seen to be translated to the letters D and J. 
