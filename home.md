@@ -11,3 +11,5 @@ All the information we have about the "THEY'RE COMING" ARG
   - [Phone Audio](https://github.com/junk-shop/they-are-coming/wiki/phone-call-audio) - All recordings of phone calls.
 
   - [Working Threads](https://github.com/junk-shop/they-are-coming/wiki/Working-Threads) - A page for linking all the currently working threads.
+
+  - [Debunks](https://github.com/junk-shop/they-are-coming/wiki/debunks) - List of debunked clues and theories
