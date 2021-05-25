@@ -42,4 +42,3 @@ On Iam8bit's website, there is a listing for an unreleased [Gravity Falls Vinyl]
 No Code is a Scottish game developer that has made two games in the past; [Stories Untold](https://en.wikipedia.org/wiki/Stories_Untold_(video_game)), and [Observation](https://en.wikipedia.org/wiki/Observation_(video_game)). Observation is a game that centered on Hexagons, and more specifically, the Hexagon on Saturn's North Pole. This ARG is also something that Observation's publisher, Devolver Digital, would do. No Code has stated they're not working on a Observation sequel.
 ### Tangential Outcomes
   - Oxenfree 2: Lost Signals; Mystery adventure game with time travel, previous game had an ARG
-  - Coldplay; Just finished a alien ARG for their new album
