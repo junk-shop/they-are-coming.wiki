@@ -1,0 +1,1 @@
+this page is for information on all the cards
