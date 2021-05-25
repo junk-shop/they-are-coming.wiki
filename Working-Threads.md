@@ -24,3 +24,19 @@ In addition, Saturn is known to have [a hexagon on its northern polar cap](https
 
 # Outcomes
 There are a few theories as to what this ARG is promoting, with attempts to work backwards from there:
+### Starfield
+Starfield is Bethesda's upcoming game, we know very little about it but there are a few reasons for the connection:
+  - [Bethesda has worked with Iam8bit in the past](https://twitter.com/iam8bit/status/770269725821575168)
+  - There's meant to be a showcase of Starfield at E3 this year.
+  - Starfield is confirmed to be a sci-fi/space game.
+### Halo
+Halo Infinite is an upcoming Halo game that some are theorizing this could be for. Halo has a history of doing ARGs ([ILoveBees](https://en.wikipedia.org/wiki/I_Love_Bees)). Halo is a Sci-Fi shooter that regularly features alien civilizations.
+### Fortnite
+There is rumor of the next season of [Fortnite Season 7 being about aliens](https://www.forbes.com/sites/paultassi/2021/05/25/fortnite-leaks-reveal-an-imminent-alien-invasion-for-season-7/?sh=239ba35e1b5a). There is a URL associated with Iam8bit which uses the name of Fortnite's PvE mode (savetheworld.iam8bit.com), but that was debunked as part of an old event.
+### Gravity Falls Vinyl
+On Iam8bit's website, there is a listing for an unreleased [Gravity Falls Vinyl](https://www.iam8bit.com/products/gravity-falls-soundtrack-2xlp), where they "Occasionally, and with absolutely no warning, we’ll share glimpses of the album as it takes its final form, via the interwebs (ephemeral mail… err… e-mail; Twitter seances; etc.)". Gravity Falls is known to do ARGs like this for the past.
+### No Code
+No Code is a Scottish game developer that has made two games in the past; [Stories Untold](https://en.wikipedia.org/wiki/Stories_Untold_(video_game)), and [Observation](https://en.wikipedia.org/wiki/Observation_(video_game)). Observation is a game that centered on Hexagons, and more specifically, the Hexagon on Saturn's North Pole. This ARG is also something that Observation's publisher, Devolver Digital, would do. No Code has stated they're not working on a Observation sequel.
+### Tangential Outcomes
+  - Oxenfree 2: Lost Signals; Mystery adventure game with time travel, previous game had an ARG
+  - Coldplay; Just finished a alien ARG for their new album
