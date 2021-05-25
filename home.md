@@ -1,7 +1,9 @@
-Welcome to the they-are-coming wiki!
+# "THEY'RE COMING" WIKI
 
-PAGES:
+All the information we have about the "THEY'RE COMING" ARG
 
-[Cards](https://github.com/junk-shop/they-are-coming/wiki/cards)
+## PAGES:
 
-[Posters](https://github.com/junk-shop/they-are-coming/wiki/posters)
+  - [Cards](https://github.com/junk-shop/they-are-coming/wiki/cards) - List of all postcards found so far, plus additional information
+
+  - [Posters](https://github.com/junk-shop/they-are-coming/wiki/posters) - List of all posters found so far, plus additional information
