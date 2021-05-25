@@ -18,7 +18,7 @@ There is a vertical line with arrowheads on both ends on each card, with a numbe
 * US NUMBER: 1 575 291 7617
 * UK NUMBER: 44 1722 638030
 
-The US number can be traced to Roswell, New Mexico, while the UK number traces to Salisbury in England, near Stonehenge. In both instances, when called the number will play a prerecorded audio before automatically ending the call.
+The US number can be traced to Roswell, New Mexico, while the UK number traces to Salisbury in England, near Stonehenge. In both instances, when called the number will play a [prerecorded audio](https://github.com/junk-shop/they-are-coming/wiki/phone-call-audio) before automatically ending the call.
 
 ### Six-Digit Number
 There is a six-digit number located on each card that unique to each card design. The number is stylized with a comma, which can be used to interpret the number as an ordered pair. When all six numbers are plotted on a graph, a regular hexagon is formed.
