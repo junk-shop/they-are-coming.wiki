@@ -15,3 +15,5 @@ A Twitch Streamer by the name of [AussieAntics](https://www.twitch.tv/aussieanti
 
 In the clip, the video from the DVD clearly shows the glyph from the [grid-hexagon](https://github.com/junk-shop/they-are-coming/wiki/grid-hexagon) card, in what looks to be a drawing of some sort on the ground in real life.
 
+
+
