@@ -1,6 +1,6 @@
 ## BEST THREADS
 
-  - **Fortnite** - A few streamers have reported receiving materials that seem to link to this ARG
+  - [**Fortnite**](https://github.com/junk-shop/they-are-coming/wiki/fortnite-theory) - A few streamers have reported receiving materials that seem to link to this ARG
 
 ## OTHER THREADS
 
