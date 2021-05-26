@@ -1,11 +1,27 @@
 # Phone Call Audio
 
-[US Audio pre-May 24th](/junk-shop/they-are-coming/blob/main/audio/phone-calls/FirstCall.wav) ([Listen](https://voca.ro/1bdL72OR0oEP))
+# Pre May 24th
+[US Audio](/junk-shop/they-are-coming/blob/main/audio/phone-calls/FirstCall.wav) ([Listen](https://voca.ro/1bdL72OR0oEP))
+[UK Audio](/junk-shop/they-are-coming/blob/main/audio/phone-calls/UKFirstCall.wav) ([Listen](https://voca.ro/1dERRzrrJhYJ))
 
-[US Audio May 24th](/junk-shop/they-are-coming/blob/main/audio/phone-calls/SecondCall.wav) ([Listen](https://voca.ro/1fCq01Nw3KZO))
+Nothing but static and random noise.
+# May 24th
+  [US Audio](/junk-shop/they-are-coming/blob/main/audio/phone-calls/SecondCall.wav) ([Listen](https://voca.ro/1fCq01Nw3KZO))
+  [UK Audio](/junk-shop/they-are-coming/blob/main/audio/phone-calls/UKFirstCall.wav) ([Listen](https://voca.ro/1dERRzrrJhYJ))
 
-[Link to US Audio As Of May 25th](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/ThirdCall.mp3) ([Listen](https://voca.ro/1fhYFRuco1Sw))
+  Some time on May 25th, the audio of the US phone call was changed to have someone speaking. From about 0:04 to 0:05, someone says "There is something weird going on. The UK Number remained unchanged.
 
-[US Audio As Of May 26th](/junk-shop/they-are-coming/blob/main/audio/phone-calls/FourthCall.wav) ([Listen](https://voca.ro/1jXFhcr2CcHW))
+It was also at this time that the audio was thought to resemble the [Sounds of Saturn](https://github.com/junk-shop/they-are-coming/wiki/Working-Threads#saturn).
+# May 25th
+  [US Audio](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/ThirdCall.wav) ([Listen](https://voca.ro/1fhYFRuco1Sw))
+  [UK Audio](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/UKSecondCall.wav) ([Listen](https://voca.ro/1cS7bMojapt2))
 
-- People have noted that the sound in the audio is similar to the captured audio near Saturn
+In the US phone call, the audio was remixed to be a little cleaner, but other than that it was the same audio.
+
+The UK Audio, however updated to match the audio from US May 24th. There were reports of a few small discrepancies, but nothing substantial.
+
+# May 26th
+  [US Audio](/junk-shop/they-are-coming/blob/main/audio/phone-calls/FourthCall.wav) ([Listen](https://voca.ro/1jXFhcr2CcHW))
+  [UK Audio](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/UKSecondCall.wav) ([Listen](https://voca.ro/1cS7bMojapt2)
+
+At about 9AM PST (Noon EST) on May 26th, the US Audio was changed to say "Processing signal is still ongoing", along with more strange noises. A spectrogram revealed that there were Gemini symbol within the audio.
