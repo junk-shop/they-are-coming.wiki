@@ -8,5 +8,7 @@ There is rumor of the next season of [Fortnite Season 7 being about aliens](http
 
 ## Aussie Video
 
-A Twitch Streamer by the name of AussieAntics played a video on stream with a DVD and player he reportedly got from Fortnite/Epic, the whole video can be found [here](https://www.twitch.tv/videos/1035370198), while the downloaded clip can be found in the repo [here].
+A Twitch Streamer by the name of [AussieAntics](https://www.twitch.tv/aussieantics) played a video on stream with a DVD and player he reportedly got from Fortnite/Epic, the whole video can be found [here](https://www.twitch.tv/videos/1035370198), while the downloaded clip can be found in the repo [here](https://github.com/junk-shop/they-are-coming/blob/main/clues/aussie-clip-20210525.mp4).
+
+In the clip, the video from the DVD clearly shows the glyph from the [grid-hexagon](https://github.com/junk-shop/they-are-coming/wiki/grid-hexagon) card, in what looks to be a drawing of some sort on the ground in real life.
 
