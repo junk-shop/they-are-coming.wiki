@@ -2,7 +2,11 @@
 
 All the information we have about the "THEY'RE COMING" ARG
 
-## PAGES:
+## NOTABLE PAGES:
+
+  - [Fortnite Theory](https://github.com/junk-shop/they-are-coming/wiki/fortnite-theory)
+
+## MAIN SECTIONS:
 
   - [Cards](https://github.com/junk-shop/they-are-coming/wiki/cards) - List of all postcards found so far, plus additional information.
 
