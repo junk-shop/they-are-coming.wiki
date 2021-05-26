@@ -8,4 +8,5 @@ There is rumor of the next season of [Fortnite Season 7 being about aliens](http
 
 ## Aussie Video
 
+A Twitch Streamer by the name of AussieAntics played a video on stream with a DVD and player he reportedly got from Fortnite/Epic, the whole video can be found [here](https://www.twitch.tv/videos/1035370198), while the downloaded clip can be found in the repo [here].
 
