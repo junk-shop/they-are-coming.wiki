@@ -4,6 +4,8 @@ As of 2021-05-25, we've received new information that leads us to believe that t
 
 ## Initial Reasoning
 
+There is rumor of the next season of [Fortnite Season 7 being about aliens](https://www.forbes.com/sites/paultassi/2021/05/25/fortnite-leaks-reveal-an-imminent-alien-invasion-for-season-7/?sh=239ba35e1b5a). There is a URL associated with Iam8bit which uses the name of Fortnite's PvE mode (savetheworld.iam8bit.com), but that was debunked as part of an old event.
+
 ## Aussie Video
 
 
