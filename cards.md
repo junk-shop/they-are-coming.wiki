@@ -11,7 +11,7 @@ These cards appeared in peoples' mailboxes around the world, anywhere from one t
 Each card has a unique design, but certain layout characteristics are repeated across all six variations.
 
 ### "THEY'RE COMING" Text
-At the top of each card, the phrase "THEY'RE COMING" is written in approximately the same size and vertical alignment. The font used is (insert font name)
+At the top of each card, the phrase "THEY'RE COMING" is written in approximately the same size and vertical alignment. The font used seems to be a modified version of [Manufaktur](https://en.bestfonts.pro/font/manufaktur)
 
 ### Vertical Line & Number
 There is a vertical line with arrowheads on both ends on each card, with a number running alongside it. This number appears to vary between the US and UK variants of the card. Spaces have been added to the following numbers for readability:
