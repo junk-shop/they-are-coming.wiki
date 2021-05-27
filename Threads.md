@@ -1,6 +1,7 @@
 ## BEST THREADS
 
-  - [**Fortnite**](https://github.com/junk-shop/they-are-coming/wiki/fortnite-theory) - A few streamers have reported receiving materials that seem to link to this ARG
+  - [**Fortnite**](https://github.com/junk-shop/they-are-coming/wiki/fortnite-theory) - A few streamers have reported receiving materials that seem to link to this ARG.
+  - [**Saturn 6**](https://github.com/junk-shop/they-are-coming/wiki/Saturn6-Theory) - The number 6, and the planet Saturn seem to appear alot!
 
 ## OTHER THREADS
 
