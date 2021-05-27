@@ -9,7 +9,8 @@ Calling these numbers, pre-recorded audio messages can be heard. These audio mes
 # First Audio Message
   <img align=right src="https://github.com/junk-shop/they-are-coming/blob/main/clues/PhoneCall_1.png" width="500"/>
 
-  [Download WAV](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/PhoneCall_1.wav?raw=true) ([Listen](https://whyp.it/t/phonecall-1-08080))
+  [Download WAV](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/PhoneCall_1.wav?raw=true) |
+  <a href="https://whyp.it/t/phonecall-1-08080" target="_blank">Listen</a>
 
     Heard when calling before May 24th
 
@@ -18,7 +19,8 @@ Garbled static sweeps and random noise. No intelligible speech. Spectrogram reve
 # Second Audio Message
 <img align=right src="https://github.com/junk-shop/they-are-coming/blob/main/clues/PhoneCall_2.png" width="500"/>
 
-  [Download WAV](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/PhoneCall_2.wav?raw=true) ([Listen](https://whyp.it/t/phonecall-2-32059))
+  [Download WAV](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/PhoneCall_2.wav?raw=true) |
+  <a href="https://whyp.it/t/phonecall-2-32059 " target="_blank">Listen</a>
 
     Heard when calling after:  
     May 24th, 9AM PST - US Number  
@@ -31,7 +33,8 @@ Many have pointed out the similarities of the audio to the [Sounds of Saturn](ht
 # Third Audio Message
 <img align=right src="https://github.com/junk-shop/they-are-coming/blob/main/clues/PhoneCall_3.png" width="500"/>
 
-  [Download WAV](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/PhoneCall_3.wav?raw=true) ([Listen](https://whyp.it/t/phonecall-3-86557))
+  [Download WAV](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/PhoneCall_3.wav?raw=true) |
+  <a href="https://whyp.it/t/phonecall-3-86557" target="_blank">Listen</a>
 
     Heard when calling after:  
     May 26th, 9AM PST - US Number  
@@ -44,7 +47,8 @@ Sidenote: It was thought at first that on May 25th the audio was updated to make
 # Fourth Audio Message
 <img align=right src="https://github.com/junk-shop/they-are-coming/blob/main/clues/PhoneCall_4.png" width="500"/>
 
-  [Download WAV](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/PhoneCall_4.wav?raw=true) ([Listen](https://whyp.it/t/phonecall-4-32719))
+  [Download WAV](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/PhoneCall_4.wav?raw=true) |
+  <a href="https://whyp.it/t/phonecall-4-32719" target="_blank">Listen</a>
 
     Heard when calling after:  
     May 27th, 9AM PST - US Number  
