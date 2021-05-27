@@ -37,6 +37,12 @@ The UK number's audio remained unchanged as well.
 [US Number Recording](/junk-shop/they-are-coming/blob/main/audio/phone-calls/USFourthCall.wav) ([Listen](https://voca.ro/1jXFhcr2CcHW))
 [UK Number Recording](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/UKSecondCall.wav) ([Listen](https://voca.ro/1cS7bMojapt2))
 
-At around 9AM PST (Noon EST) on May 26th, the US number's audio was changed once more. This time, a female voice could be heard saying: "Deciphering the signal is still ongoing", along with new static sweeps. A spectrogram revealed that the sweeps were Gemini symbols within the audio.
+At 9AM PST (Noon EST) on May 26th, the US number's audio was changed once more. This time, a female voice could be heard saying: "Deciphering the signal is still ongoing", along with new static sweeps. A spectrogram revealed that the sweeps were Gemini symbols within the audio.
 
 The UK number's audio updated to match the US around 9-10PM BST (4-5 hours after the US number's audio changed).
+
+# May 27th
+
+At 9AM PST (Noon EST) on May 27th, the US number's audio changed again. Encoded in it were symbols showing 6 phases of the moon, as revealed by the spectrogram. The female voice can be heard once more, this time saying: "If any of you are any good with weird signals, pick up, okay?"
+
+There are on-going discussions regarding the exact transcript of the voice line, as it's the hardest to clearly make out of all the previous recordings.
