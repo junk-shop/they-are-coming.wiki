@@ -31,4 +31,4 @@ The UK number's audio remained unchanged as well.
 
 At around 9AM PST (Noon EST) on May 26th, the US number's audio was changed once more. This time, a female voice could be heard saying: "Deciphering the signal is still ongoing", along with new static sweeps. A spectrogram revealed that the sweeps were Gemini symbols within the audio.
 
-The UK numbers' audio updated to match the US around 9-10PM BST (4-5 hours after the US number's audio changed)
+The UK number's audio updated to match the US around 9-10PM BST (4-5 hours after the US number's audio changed).
