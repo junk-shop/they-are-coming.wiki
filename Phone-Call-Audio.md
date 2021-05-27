@@ -19,7 +19,7 @@ Garbled static sweeps and random noise. Spectrogram reveals unidentified round s
 
 Sometime during the morning hours, most likely around 9AM PST, the audio of the US number changed. A man's voice could be heard saying: "There's something weird going on" over different static sweeps.
 
-The UK number's audio remained unchanged until some time around 9-10PM BST, when it was updated to match the US Audio.
+The UK number's audio remained unchanged until sometime around 9-10PM BST, when it was updated to match the US Audio.
 
 It was also at this time that the audio was thought to resemble the [Sounds of Saturn](https://github.com/junk-shop/they-are-coming/wiki/Working-Threads#saturn).
 
