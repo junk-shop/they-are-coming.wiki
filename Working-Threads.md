@@ -40,10 +40,3 @@ No Code is a Scottish game developer that has made two games in the past; [Stori
 
 ### Tangential Outcomes
   - Oxenfree 2: Lost Signals; Mystery adventure game with time travel, previous game had an ARG
-
-# Debunked
-
-### Gravity Falls Vinyl
-On Iam8bit's website, there is a listing for an unreleased [Gravity Falls Vinyl](https://www.iam8bit.com/products/gravity-falls-soundtrack-2xlp), where they "Occasionally, and with absolutely no warning, we’ll share glimpses of the album as it takes its final form, via the interwebs (ephemeral mail… err… e-mail; Twitter seances; etc.)". Gravity Falls is known to do ARGs like this for the past.
-
-On May 25th, at about 9AM PST (Noon EST), someone discovered that Iam8bit had two subdomains registered, [dipperssecretshame](https://dipperssecretshame.iam8bit.com/) and [dipperssecretscheme](https://dipperssecretscheme.iam8bit.com/). The webpage displayed a text field work "Got the Password, Pine Tree?" written above it. Nothing happened for a while longer until around 6:30PM PST (10:30PM EST) the website was brought to attention again. After ~30 minutes of fiddling, the password "MasonPines" was used, which allowed access. What showed was an audio file of Dipper singing "Disco Girl", but nothing else. As of right now this is debunked as something related to They're Coming.
