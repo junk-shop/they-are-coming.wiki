@@ -31,7 +31,7 @@ Many have pointed out the similarities of the audio to the [Sounds of Saturn](ht
 # Third Audio Message
 <img align=right src="https://github.com/junk-shop/they-are-coming/blob/main/clues/PhoneCall_3.png" width="500"/>
 
-  [Download WAV](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/PhoneCall_3.wa?raw=truev) ([Listen](whyp.it/t/phonecall-3-86557))
+  [Download WAV](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/PhoneCall_3.wav?raw=true) ([Listen](whyp.it/t/phonecall-3-86557))
 
     Heard when calling after:  
     May 26th, 9AM PST - US Number  
