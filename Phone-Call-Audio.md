@@ -11,8 +11,7 @@ Calling these numbers, pre-recorded audio messages can be heard. These audio mes
 
   [Download WAV](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/PhoneCall_1.wav) ([Listen](whyp.it/t/phonecall-1-08080))
 
-    Heard when people first started calling the numbers  
-    written on the postcards and posters (between May 22nd and May 24th).
+    Heard when calling before May 24th
 
 Garbled static sweeps and random noise. No intelligible speech. Spectrogram reveals unidentified round shapes.
 
