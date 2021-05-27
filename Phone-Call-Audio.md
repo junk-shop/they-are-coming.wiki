@@ -7,7 +7,7 @@ In the UK: +44 1722 638030
 Calling these numbers, pre-recorded audio messages can be heard. These audio messages change on a (mostly) daily basis. The audio messages are usually around 30 seconds long, and contain static sweeps (which conceal symbols that can be viewed in a spectrogram) and short voice-lines.
 
 # First Audio Message
-  <img align=right src="https://github.com/junk-shop/they-are-coming/blob/main/clues/PhoneCall_1.png" height="200"/>
+  <img align=right src="https://github.com/junk-shop/they-are-coming/blob/main/clues/PhoneCall_1.png" width="500"/>
 
   [Download WAV](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/PhoneCall_1.wav) ([Listen](whyp.it/t/phonecall-1-08080))
 
@@ -17,7 +17,7 @@ Calling these numbers, pre-recorded audio messages can be heard. These audio mes
 Garbled static sweeps and random noise. No intelligible speech. Spectrogram reveals unidentified round shapes.
 
 # Second Audio Message
-<img align=right src="https://github.com/junk-shop/they-are-coming/blob/main/clues/PhoneCall_2.png" height="200"/>
+<img align=right src="https://github.com/junk-shop/they-are-coming/blob/main/clues/PhoneCall_2.png" width="500"/>
 
   [Download WAV](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/PhoneCall_2.wav) ([Listen](whyp.it/t/phonecall-2-32059))
 
@@ -30,7 +30,7 @@ A man's voice saying: "There's something weird going on" over different static s
 Many have pointed out the similarities of the audio to the [Sounds of Saturn](https://github.com/junk-shop/they-are-coming/wiki/Working-Threads#saturn).
 
 # Third Audio Message
-<img align=right src="https://github.com/junk-shop/they-are-coming/blob/main/clues/PhoneCall_3.png" height="200"/>
+<img align=right src="https://github.com/junk-shop/they-are-coming/blob/main/clues/PhoneCall_3.png" width="500"/>
 
   [Download WAV](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/PhoneCall_3.wav) ([Listen](whyp.it/t/phonecall-3-86557))
 
@@ -43,7 +43,7 @@ A female voice saying: "Deciphering the signal is still ongoing", along with new
 Sidenote: It was thought at first that on May 25th the audio was updated to make the speech more intelligible. Comparing spectrograms of all recordings shared online between May 24th and May 25th proved this to be false. No differences were found in the audio beyond the quality of the actual method used to record the phone call.
 
 # Fourth Audio Message
-<img align=right src="https://github.com/junk-shop/they-are-coming/blob/main/clues/PhoneCall_4.png" height="200"/>
+<img align=right src="https://github.com/junk-shop/they-are-coming/blob/main/clues/PhoneCall_4.png" width="500"/>
 
   [Download WAV](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/PhoneCall_4.wav) ([Listen](whyp.it/t/phonecall-4-32719))
 
