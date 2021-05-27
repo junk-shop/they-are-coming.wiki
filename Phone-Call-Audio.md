@@ -1,30 +1,34 @@
 # Phone Call Audio
 
 # Pre May 24th
-[US Audio](/junk-shop/they-are-coming/blob/main/audio/phone-calls/FirstCall.wav) ([Listen](https://voca.ro/1bdL72OR0oEP))
-[UK Audio](/junk-shop/they-are-coming/blob/main/audio/phone-calls/UKFirstCall.wav) ([Listen](https://voca.ro/1dERRzrrJhYJ))
+[US Number Recording](/junk-shop/they-are-coming/blob/main/audio/phone-calls/FirstCall.wav) ([Listen](https://voca.ro/1bdL72OR0oEP))
+[UK Number Recording](/junk-shop/they-are-coming/blob/main/audio/phone-calls/UKFirstCall.wav) ([Listen](https://voca.ro/1dERRzrrJhYJ))
 
-Nothing but static and random noise.
+Garbled static sweeps and random noise. Spectrogram reveals unidentified round shapes.
 <img align="right" src="https://github.com/junk-shop/they-are-coming/blob/main/clues/USFirstCall.png" height="200"/>
 
 
 # May 24th
-  [US Audio](/junk-shop/they-are-coming/blob/main/audio/phone-calls/SecondCall.wav) ([Listen](https://voca.ro/1fCq01Nw3KZO))
-  [UK Audio](/junk-shop/they-are-coming/blob/main/audio/phone-calls/UKFirstCall.wav) ([Listen](https://voca.ro/1dERRzrrJhYJ))
+[US Number Recording](/junk-shop/they-are-coming/blob/main/audio/phone-calls/SecondCall.wav) ([Listen](https://voca.ro/1fCq01Nw3KZO))
+[UK Number Recording](/junk-shop/they-are-coming/blob/main/audio/phone-calls/UKFirstCall.wav) ([Listen](https://voca.ro/1dERRzrrJhYJ))
 
-  Some time on May 25th, the audio of the US phone call was changed to have someone speaking. From about 0:04 to 0:05, someone says "There is something weird going on. The UK Number remained unchanged.
+Sometime during the morning hours, most likely around 9AM PST, the audio of the US number changed. A man's voice could be heard saying: "There's something weird going on" over different static sweeps.
+
+The UK number's audio remained unchanged until some time around 9-10PM BST, when it was updated to match the US Audio.
 
 It was also at this time that the audio was thought to resemble the [Sounds of Saturn](https://github.com/junk-shop/they-are-coming/wiki/Working-Threads#saturn).
 # May 25th
-  [US Audio](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/ThirdCall.wav) ([Listen](https://voca.ro/1fhYFRuco1Sw))
-  [UK Audio](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/UKSecondCall.wav) ([Listen](https://voca.ro/1cS7bMojapt2))
+[US Number Recording](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/ThirdCall.wav) ([Listen](https://voca.ro/1fhYFRuco1Sw))
+[UK Number Recording](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/UKSecondCall.wav) ([Listen](https://voca.ro/1cS7bMojapt2))
 
-In the US phone call, the audio was remixed to be a little cleaner, but other than that it was the same audio.
+The phone call remained unchanged. At first it was thought the audio was remixed to make the voice a bit clearer, but comparing spectrograms of all recordings shared online between May 24th and May 25th revealed the audio was not altered.
 
-The UK Audio, however updated to match the audio from US May 24th. ~~There were reports of a few small discrepancies, but nothing substantial.~~ This was later proven to be false with the use of spectrogram. 
+The UK number's audio remained unchanged as well.
 
 # May 26th
-  [US Audio](/junk-shop/they-are-coming/blob/main/audio/phone-calls/FourthCall.wav) ([Listen](https://voca.ro/1jXFhcr2CcHW))
-  [UK Audio](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/UKSecondCall.wav) ([Listen](https://voca.ro/1cS7bMojapt2)
+[US Number Recording](/junk-shop/they-are-coming/blob/main/audio/phone-calls/FourthCall.wav) ([Listen](https://voca.ro/1jXFhcr2CcHW))
+[UK Number Recording](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/UKSecondCall.wav) ([Listen](https://voca.ro/1cS7bMojapt2)
 
-At about 9AM PST (Noon EST) on May 26th, the US Audio was changed to say "Processing signal is still ongoing", along with more strange noises. A spectrogram revealed that there were Gemini symbol within the audio. The UK Audio, meanwhile, was unchanged.
+At around 9AM PST (Noon EST) on May 26th, the US number's audio was changed once more. This time, a female voice could be heard saying: "Deciphering the signal is still ongoing", along with new static sweeps. A spectrogram revealed that the sweeps were Gemini symbols within the audio.
+
+The UK numbers' audio updated to match the US around 9-10PM BST (4-5 hours after the US number's audio changed)
