@@ -1,4 +1,4 @@
-# Fortnite Theory
+# Fortnite Connection
 
 As of 2021-05-25, we've received new information that leads us to believe that this ARG is most likely related to the game Fortnite.
 
@@ -15,6 +15,6 @@ A Twitch Streamer by the name of [AussieAntics](https://www.twitch.tv/aussieanti
 
 In the clip, the video from the DVD clearly shows the glyph from the [grid-hexagon](https://github.com/junk-shop/they-are-coming/wiki/grid-hexagon) card, in what looks to be a drawing of some sort on the ground in real life.
 
-Later in the stream he is reported to have said that he would be making a video about it tomorrow (2021-05-26), if the clip is found/video is made, this will be updated accordingly.
+Later in the stream he is reported to have said that he would be making a video about it on 2021-05-26, but nothing more substantial came from it.
 
-
+## Later Videos
