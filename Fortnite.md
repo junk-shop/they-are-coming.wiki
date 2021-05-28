@@ -1,6 +1,5 @@
-# Fortnite Connection
+# A Case For Fortnite
 
-As of 2021-05-27, there is information that suggests Fortnite is related to the ARG.
 
 ## Initial Leaks
 
