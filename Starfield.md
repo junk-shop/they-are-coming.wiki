@@ -19,7 +19,7 @@ Starfield was strongly hinted at to be in Xbox and Bethesda's E3 presentation. [
 
 Some of the reoccurring elements in the ARG also has ties to leaked content from Starfield. A reoccurring element of this ARG is [hexagons](https://github.com/junk-shop/they-are-coming/wiki/Saturn6-Theory#6). One of the major companies in Starfield is Called "Axion Energy". Pictured below, is a render of their logo, as well as it appearing in-game.
 
-| <img src="https://github.com/junk-shop/they-are-coming/blob/main/clues/AxionRender.jpg" height=350px>| <img src="https://github.com/junk-shop/they-are-coming/blob/main/clues/AxionInGame.jpg" height=350px>| 
+| <img src="https://github.com/junk-shop/they-are-coming/blob/main/clues/AxionRender.jpg" height=300px>| <img src="https://github.com/junk-shop/they-are-coming/blob/main/clues/AxionInGame.jpg" height=300px>| 
 |-------|--------|
 <img src="https://github.com/junk-shop/they-are-coming/blob/main/clues/UI.png" align=right>
 In addition, in an image of the player's UI, pictured to the left, there's two connections so imagery seen in the ARG. 
