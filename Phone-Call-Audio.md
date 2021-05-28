@@ -1,9 +1,9 @@
 # Phone Call Audio Messages
 
 On the postcards and posters of "THEY'RE COMING", a phone number is found, depending on the location.  
-United States: +1 (575) 291-7616 (Roswell, New Mexico)  
-United Kingdom: +44 1722 638030 (Salisbury, England)  
-Australia*: +61 7 3186 1051 (Brisbane, Queensland)  
+    United States: +1 (575) 291-7616 (Roswell, New Mexico)  
+    United Kingdom: +44 1722 638030 (Salisbury, England)  
+    Australia*: +61 7 3186 1051 (Brisbane, Queensland)  
 
 Calling these numbers, pre-recorded audio messages can be heard. These audio messages change on a (mostly) daily basis. The audio messages are usually around 30 seconds long, and contain static sweeps (which conceal symbols that can be viewed in a spectrogram) and short voice-lines.
 
