@@ -1,11 +1,11 @@
 # A Case For Fortnite
 
 
-## Initial Leaks
+### Initial Leaks
 
 There is rumor of the next season of [Fortnite Season 7 being about aliens](https://www.forbes.com/sites/paultassi/2021/05/25/fortnite-leaks-reveal-an-imminent-alien-invasion-for-season-7/?sh=239ba35e1b5a). There is a URL associated with Iam8bit which uses the name of Fortnite's PvE mode (savetheworld.iam8bit.com), but that was debunked as part of an old event.
 
-## Aussie Video
+### Aussie Video
 
 A Twitch Streamer by the name of [AussieAntics](https://www.twitch.tv/aussieantics) played a video on stream with a DVD and player he reportedly got from Fortnite/Epic, the whole video can be found [here](https://www.twitch.tv/videos/1035370198), while the downloaded clip can be found in the repo [here](https://github.com/junk-shop/they-are-coming/blob/main/clues/aussie-clip-20210525.mp4).
 
@@ -16,11 +16,11 @@ In the clip, the video from the DVD clearly shows the glyph from the [grid-hexag
 
 Later in the stream he is reported to have said that he would be making a video about it on 2021-05-26, but nothing more substantial came from it.
 
-## Later Videos
+### Later Videos
 
 As time went on, [more](https://www.youtube.com/watch?v=iw_Q0pZwdug) [streamers](https://youtu.be/pqEx__XVAdE?t=171) [started](https://twitter.com/InTheLittleWood/status/1397535179296624642) [receiving](https://youtu.be/c7PdIV65Ewc?t=164) similar DVDs. [Each of these DVDs held similar footage,](https://github.com/junk-shop/they-are-coming/wiki/Videos). Every one of these streamers are prominent in the Fortnite community.
 
-## More Leaks
+### More Leaks
 
 As the streamers released info about the DVDs they had received, more things were released about the upcoming Fortnite Chapter 2 Season 7. Most of this info relates to Aliens or UFOs:
 
