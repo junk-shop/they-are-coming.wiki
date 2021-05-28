@@ -18,3 +18,11 @@ Starfield was strongly hinted at to be in Xbox and Bethesda's E3 presentation. [
 ### Further Connections 
 
 Some of the reoccurring elements in the ARG also has ties to leaked content from Starfield. A reoccurring element of this ARG is [hexagons](https://github.com/junk-shop/they-are-coming/wiki/Saturn6-Theory#6). One of the major companies in Starfield is Called "Axion Energy". Pictured below, is a render of their logo, as well as it appearing in-game.
+
+| <img src="https://github.com/junk-shop/they-are-coming/blob/main/clues/AxionRender.jpg" height=350px>| <img src="https://github.com/junk-shop/they-are-coming/blob/main/clues/AxionInGame.jpg" height=350px>| 
+|-------|--------|
+<img src="https://github.com/junk-shop/they-are-coming/blob/main/clues/UI.png" align=right>
+In addition, in an image of the player's UI, pictured to the left, there's two connections so imagery seen in the ARG. 
+ 
+  - First, in the [forth audio call](https://github.com/junk-shop/they-are-coming/wiki/Phone-Call-Audio#fourth-audio-message) the spectrogram revealed some symbols that resemble the phases of the moon. The symbols are in the exact same style as one found in the UI.
+  - Second, [one of the cards](https://github.com/junk-shop/they-are-coming/wiki/star-circles) has a two circles slightly overlapping, one much smaller than the other. This closely resembles the leaked ui, but not exactly.
