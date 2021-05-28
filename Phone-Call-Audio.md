@@ -1,10 +1,14 @@
 # Phone Call Audio Messages
 
 On the postcards and posters of "THEY'RE COMING", a phone number is found, depending on the location.  
-In the US: +1 (575) 291-7616  
-In the UK: +44 1722 638030  
+United States: +1 (575) 291-7616  
+United Kingdom: +44 1722 638030  
+Australia*: +61 7 3186 1051  
 
 Calling these numbers, pre-recorded audio messages can be heard. These audio messages change on a (mostly) daily basis. The audio messages are usually around 30 seconds long, and contain static sweeps (which conceal symbols that can be viewed in a spectrogram) and short voice-lines.
+
+    *The Australian phone number was only discovered on May 28th  
+    when posters were first found in Australia
 
 # First Audio Message
   <img align=right src="https://github.com/junk-shop/they-are-coming/blob/main/clues/PhoneCall_1.png" width="500"/>
