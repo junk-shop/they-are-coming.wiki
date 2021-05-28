@@ -3,7 +3,8 @@ For some reason, the number 6 frequently pops up. There are 6 postcards, 6 order
 
 This leads to the thinking that there will be 4 more sets of posters; there are 2 currently: [D-Poster set](https://github.com/junk-shop/they-are-coming/wiki/d-posters) and [J-Poster set](https://github.com/junk-shop/they-are-coming/wiki/j-posters).
 
-The audio calls have been confirmed to be updated twice; both times [they have six-word sentences](https://github.com/junk-shop/they-are-coming/wiki/phone-call-audio).
+~~The audio calls have been confirmed to be updated twice; both times [they have six-word sentences](https://github.com/junk-shop/they-are-coming/wiki/phone-call-audio).~~
+(Update: The fourth audio message, heard on May 27th, has a sentence longer than six words.)
 
 ---
 
