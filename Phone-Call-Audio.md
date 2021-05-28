@@ -45,7 +45,7 @@ Many have pointed out the similarities of the audio to the [Sounds of Saturn](ht
 
 A female voice saying: "Deciphering the signal is still ongoing", along with new static sweeps. Spectrogram revealed Gemini symbols, repeated three times.
 
-Sidenote: It was thought at first that on May 25th the audio was updated to make the speech more intelligible. Comparing spectrograms of all recordings shared online between May 24th and May 25th proved this to be false. No differences were found in the audio beyond the quality of the actual method used to record the phone call.
+Sidenote: It was thought at first that on May 25th the audio message was updated to make the speech more intelligible. Comparing spectrograms of all recordings shared online between May 24th and May 25th proved this to be false. No differences were found in the audio messages beyond the quality of the actual method used to record the phone call.
 
 # Fourth Audio Message
 <img align=right src="https://github.com/junk-shop/they-are-coming/blob/main/clues/PhoneCall_4.png" width="500"/>
