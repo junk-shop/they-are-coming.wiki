@@ -19,6 +19,7 @@ For now, the scope of this is mostly a mystery.
 
   - [**Fortnite**](https://github.com/junk-shop/they-are-coming/wiki/fortnite) - A few streamers have reported receiving materials that seem to link to this ARG.
   - [**Saturn 6**](https://github.com/junk-shop/they-are-coming/wiki/Saturn6-Theory) - The number 6, and the planet Saturn seem to appear alot!
+  - [**Starfield**](https://github.com/junk-shop/they-are-coming/wiki/Starfield) - Bethesda's upcoming game--Starfield--seems important.
 
 ## OTHER THREADS
 
@@ -29,11 +30,6 @@ We're actively compiling a list of any threads that are can still be considered 
 ## PAST THREADS
 
 There are a few theories as to what this ARG is promoting, with attempts to work backwards from there:
-### Starfield
-Starfield is Bethesda's upcoming game, we know very little about it but there are a few reasons for the connection:
-  - [Bethesda has worked with Iam8bit in the past](https://twitter.com/iam8bit/status/770269725821575168)
-  - There's meant to be a showcase of Starfield at E3 this year.
-  - Starfield is confirmed to be a sci-fi/space game.
 ### Halo
 Halo Infinite is an upcoming Halo game that some are theorizing this could be for. Halo has a history of doing ARGs ([ILoveBees](https://en.wikipedia.org/wiki/I_Love_Bees)). Halo is a Sci-Fi shooter that regularly features alien civilizations.
 ### Fortnite
