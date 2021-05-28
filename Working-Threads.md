@@ -1,3 +1,20 @@
+
+## CONNECTIONS
+
+In the first few hours of the postcards being received, many people were wondering why they got the postcards. As people started getting together, a few things facts started coming together:
+
+  - Most people who received a postcard ordered from the website [Iam8bit](www.iam8bit.com) at least once.
+  - Most people are into video games / pop culture media.
+  - Most people have accounts under stuff like: Microsoft, Nintendo, Sony, WB Games, Ubisoft, etc.
+
+Things unexplained about this:
+
+  - A very small amount of people who aren't gamers got this as well.
+  - A smaller amount of people who haven't ordered from iam8bit got this as well.
+  - People having less cards than others, some have 1 - some have 2 - some have 3 - barely anyone has 4 or more.
+
+For now, the scope of this is mostly a mystery.
+
 ## BEST THREADS
 
   - [**Fortnite**](https://github.com/junk-shop/they-are-coming/wiki/fortnite) - A few streamers have reported receiving materials that seem to link to this ARG.
@@ -8,18 +25,6 @@
 We're actively compiling a list of any threads that are can still be considered for this ARG.
 
 ??? 
-
-## CONNECTIONS
-  - Most people who received a postcard ordered from the website [Iam8bit](www.iam8bit.com) at least once.
-  - Most people are into video games / pop culture media.
-  - Most people have accounts under stuff like: Microsoft, Nintendo, Sony, WB Games, Ubisoft, etc.
-
-Things unexplained about this:
-  - A very small amount of people who aren't gamers got this as well.
-  - A smaller amount of people who haven't ordered from iam8bit got this as well.
-  - People having less cards than others, some have 1 - some have 2 - some have 3 - barely anyone has 4 or more.
-
-For now, the scope of this is mostly a mystery.
 
 ## PAST THREADS
 
