@@ -5,13 +5,17 @@ On the postcards and posters of "THEY'RE COMING", a phone number is found, depen
 United States: **+1 (575) 291-7616** _(Roswell, New Mexico)_  
 United Kingdom: **+44 1722 638030** _(Salisbury, England)_  
 Australia*: **+61 7 3186 1051** _(Brisbane, Queensland)_  
+Germany**<sup>1</sup>: **+49 800 1816543** _(Toll-free number)_
 
-Calling these numbers, pre-recorded audio messages can be heard. These audio messages change on a (mostly) daily basis. The audio messages are usually around 30 seconds long, and contain static sweeps (which conceal symbols that can be viewed in a spectrogram) and short voice-lines.
+Calling these numbers, pre-recorded audio messages can be heard. These audio messages change on a (mostly) daily basis. The audio messages are usually around 30 seconds long, and contain static sweeps (which conceal symbols that can be viewed in a spectrogram) and short voice-lines. 
 
 <br>
-<br>
 
-*The Australian phone number was only discovered on May 28th when images of posters in Australia were [shared on Reddit](https://www.reddit.com/r/TheyreComing/comments/nmxm01/found_these_posters_in_sydney_61731861051/).
+*The Australian phone number was only discovered on May 28th when images of posters in Australia were [shared on Reddit](https://www.reddit.com/r/TheyreComing/comments/nmxm01/found_these_posters_in_sydney_61731861051/).  
+**The German phone number was only discovered on May 28th when an image of a poster near the Frankfurter Tor was [shared on Twitter](https://twitter.com/EvilRoli/status/1398332011396407303).  
+<br>
+<br>
+<sup>1</sup>The audio messages heard when calling the German number match those of the other numbers, but the voice-lines are in German instead of English. Since the German number was only discovered on May 28th, we only have recordings of the German audio messages starting from the Fourth Audio Message. Whether or not the previous audio messages had a German version as well is unknown.  
 
 # First Audio Message
   <img align=right src="https://github.com/junk-shop/they-are-coming/blob/main/clues/PhoneCall_1.png" width="500"/>
@@ -59,10 +63,14 @@ Sidenote: It was thought at first that on May 25th the audio message was updated
 
   [Download Audio](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/PhoneCall_4.wav?raw=true)
   ([Listen](https://whyp.it/t/phonecall-4-32719)) |
+  [Download German Audio](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/PhoneCall_4_DE.wav?raw=true)
+  ([Listen](https://whyp.it/t/phonecall-4-de-57563)) |
   [View Spectrogram](https://github.com/junk-shop/they-are-coming/raw/main/clues/PhoneCall_4.png?raw=true)
 
     Heard when calling after:  
     May 27th, 9AM PST - US Number  
     May 27th, 10PM BST - UK Number  
 
-A female voice (presumably, the same from before) saying: "If any of you are any good with weird signals, pick up, okay?" Spectrogram reveals symbols showing 6 phases of the moon.
+A female voice (presumably, the same from before) saying: "If any of you are any good with weird signals, pick up, okay?" Spectrogram reveals symbols showing 6 phases of the moon.  
+
+In the German audio message, the female voice says: "Wenn ihr euch mit seltsamen Signalen auskennt, meldet euch bei uns, okay?"
