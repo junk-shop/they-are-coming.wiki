@@ -7,7 +7,7 @@ There is rumor of the next season of [Fortnite Season 7 being about aliens](http
 
 ### Aussie Video
 
-A Twitch Streamer by the name of [AussieAntics](https://www.twitch.tv/aussieantics) played a video on stream with a DVD and player he reportedly got from Fortnite/Epic, the whole video can be found [here](https://www.twitch.tv/videos/1035370198), while the downloaded clip can be found in the repo [here](https://github.com/junk-shop/they-are-coming/blob/main/clues/aussie-clip-20210525.mp4).
+A Twitch Streamer by the name of [AussieAntics](https://www.twitch.tv/aussieantics) played a video on stream with a DVD and player, the whole video can be found [here](https://www.twitch.tv/videos/1035370198), while the downloaded clip can be found in the repo [here](https://github.com/junk-shop/they-are-coming/blob/main/clues/aussie-clip-20210525.mp4).
 
   - [Initial Tweets](https://twitter.com/AussieAntics/status/1397365938576453633?s=20) - First tweets related to the DVD
   - [Confirmation Tweet](https://twitter.com/AussieAntics/status/1397366247168241664?s=20) - Secondary tweet affirming that it is most likely Fortnite-related due to another Fortnite Streamer, [Loserfruit](https://twitter.com/Loserfruit) also receiving a similar package
