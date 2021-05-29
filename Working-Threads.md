@@ -15,7 +15,7 @@ Things unexplained about this:
 
 For now, the scope of this is mostly a mystery.
 
-If you've received a card, there's a poll you can [fill out].
+If you've received a card, there's a poll you can [fill out](https://forms.gle/r3XGp1qeggL16zV28).
 
 ## BEST THREADS
 
