@@ -44,6 +44,6 @@ Throughout the game, there are multiple instances of a symbol similar to the sym
 However, this symbol was also [found](https://github.com/junk-shop/they-are-coming/blob/main/clues/candlestick.jpg) in a [book of common symbols](https://github.com/junk-shop/they-are-coming/blob/main/clues/symbolbookfound.jpg) suggesting that the symbol is much more common that first believed.
 
 ### Loading Screen
-<img align=right src="https://static.wikia.nocookie.net/fortnite/images/d/d0/Bearallel_Universe_%28Full_Screen%29_-_Loading_Screen_-_Fortnite.png/revision/latest?cb=20210504230553" height=3425px>
+<img align=right src="https://static.wikia.nocookie.net/fortnite/images/d/d0/Bearallel_Universe_%28Full_Screen%29_-_Loading_Screen_-_Fortnite.png/revision/latest?cb=20210504230553" height=325px>
 
 In the first week of May, a small update came to Fortnite adding the new Fortnite Crew bonus. Among the update, there was a loading screen called "Bearallel Universe", pictured to the right. It was confirmed to be hinting towards the [June Fortnite Cew bonus, a skin called Mecha Cuddle Master](https://www.epicgames.com/fortnite/en-US/news/mecha-cuddle-master-activates-in-fortnite-crew-for-june). The shows a futuristic city, with a sign that displays a planet with rings, a possibly allusion to [Saturn](https://github.com/junk-shop/they-are-coming/wiki/Saturn6-Theory).
