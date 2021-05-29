@@ -15,6 +15,8 @@ Things unexplained about this:
 
 For now, the scope of this is mostly a mystery.
 
+If you've received a card, there's a poll you can [fill out].
+
 ## BEST THREADS
 
   - [**Fortnite**](https://github.com/junk-shop/they-are-coming/wiki/fortnite) - A few streamers have reported receiving materials that seem to link to this ARG.
