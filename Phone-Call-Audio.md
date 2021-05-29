@@ -81,3 +81,18 @@ In the German audio message, the female voice says: "Wenn ihr euch mit seltsamen
   [Download Audio](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/PhoneCall_5_AU.wav?raw=true)
   ([Listen](https://whyp.it/t/phonecall-5-au-44215)) |
   [View Spectrogram](https://github.com/junk-shop/they-are-coming/raw/main/clues/PhoneCall_5_AU.png?raw=true)
+
+    May 29th
+
+"We've got movement on that signal. This thing is bigger and weirder than any of us thought!" Spectrogram shows kangaroos.  
+
+# Fifth Audio Message (Germany)
+<img align=right src="https://github.com/junk-shop/they-are-coming/blob/main/clues/PhoneCall_5_DE.png" width="500"/>
+
+  [Download Audio](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/PhoneCall_5_DE.wav?raw=true)
+  ([Listen](https://vocaroo.com/15sTFdC69mCy)) |
+  [View Spectrogram](https://github.com/junk-shop/they-are-coming/raw/main/clues/PhoneCall_5_DE.png?raw=true)
+
+    May 29th
+
+"Das Signal bewegt sich! Es ist viel größer und seltsamer als wir alle gedacht haben!" ("The signal is moving! It is way bigger and weirder than we all thought!")
