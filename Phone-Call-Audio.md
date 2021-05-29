@@ -73,4 +73,11 @@ Sidenote: It was thought at first that on May 25th the audio message was updated
 
 A female voice (presumably, the same from before) saying: "If any of you are any good with weird signals, pick up, okay?" Spectrogram reveals symbols showing 6 phases of the moon.  
 
-In the German audio message, the female voice says: "Wenn ihr euch mit seltsamen Signalen auskennt, meldet euch bei uns, okay?"
+In the German audio message, the female voice says: "Wenn ihr euch mit seltsamen Signalen auskennt, meldet euch bei uns, okay?"  
+
+# Fifth Audio Message (Australia)
+<img align=right src="https://github.com/junk-shop/they-are-coming/blob/main/clues/PhoneCall_5_AU.png" width="500"/>
+
+  [Download Audio](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/PhoneCall_5_AU.wav?raw=true)
+  ([Listen](https://whyp.it/t/phonecall-5-au-44215)) |
+  [View Spectrogram](https://github.com/junk-shop/they-are-coming/raw/main/clues/PhoneCall_5_AU.png?raw=true)
