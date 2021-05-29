@@ -26,7 +26,8 @@ Calling these numbers, pre-recorded audio messages can be heard. These audio mes
 
     Heard when calling before May 24th
 
-Garbled static sweeps and random noise. No intelligible speech. Spectrogram reveals unidentified round shapes.
+Garbled static sweeps and random noise. No intelligible speech.  
+Spectrogram reveals unidentified round shapes.
 
 # Second Audio Message
 <img align=right src="https://github.com/junk-shop/they-are-coming/blob/main/clues/PhoneCall_2.png" width="500"/>
@@ -39,7 +40,8 @@ Garbled static sweeps and random noise. No intelligible speech. Spectrogram reve
     May 24th, 9AM PST - US Number  
     May 24th, 10PM BST - UK Number
 
-A man's voice saying: "There's something weird going on" over different static sweeps. Spectrogram shows symbols that appear to be downward-pointing arrows.
+A man's voice saying: "There's something weird going on" over different static sweeps.  
+Spectrogram shows symbols that appear to be downward-pointing arrows.
 
 Many have pointed out the similarities of the audio to the [Sounds of Saturn](https://github.com/junk-shop/they-are-coming/wiki/Working-Threads#saturn).
 
@@ -54,7 +56,8 @@ Many have pointed out the similarities of the audio to the [Sounds of Saturn](ht
     May 26th, 9AM PST - US Number  
     May 26th, 10PM BST - UK Number
 
-A female voice saying: "Deciphering the signal is still ongoing", along with new static sweeps. Spectrogram revealed Gemini symbols, repeated three times.
+A female voice saying: "Deciphering the signal is still ongoing", along with new static sweeps.  
+Spectrogram revealed Gemini symbols, repeated three times.
 
 Sidenote: It was thought at first that on May 25th the audio message was updated to make the speech more intelligible. Comparing spectrograms of all recordings shared online between May 24th and May 25th proved this to be false. No differences were found in the audio messages beyond the quality of the actual method used to record the phone call.
 
@@ -71,7 +74,8 @@ Sidenote: It was thought at first that on May 25th the audio message was updated
     May 27th, 9AM PST - US Number  
     May 27th, 10PM BST - UK Number  
 
-A female voice (presumably, the same from before) saying: "If any of you are any good with weird signals, pick up, okay?" Spectrogram reveals symbols showing 6 phases of the moon.  
+A female voice (presumably, the same from before) saying: "If any of you are any good with weird signals, pick up, okay?"  
+Spectrogram reveals symbols showing 6 phases of the moon.  
 
 In the German audio message, the female voice says: "Wenn ihr euch mit seltsamen Signalen auskennt, meldet euch bei uns, okay?"  
 
@@ -84,7 +88,8 @@ In the German audio message, the female voice says: "Wenn ihr euch mit seltsamen
 
     May 29th
 
-"We've got movement on that signal. This thing is bigger and weirder than any of us thought!" Spectrogram shows kangaroos.  
+"We've got movement on that signal. This thing is bigger and weirder than any of us thought!"  
+Spectrogram shows kangaroos.  
 
 # Fifth Audio Message (Germany)
 <img align=right src="https://github.com/junk-shop/they-are-coming/blob/main/clues/PhoneCall_5_DE.png" width="500"/>
@@ -95,4 +100,18 @@ In the German audio message, the female voice says: "Wenn ihr euch mit seltsamen
 
     May 29th
 
-"Das Signal bewegt sich! Es ist viel größer und seltsamer als wir alle gedacht haben!" ("The signal is moving! It is way bigger and weirder than we all thought!")
+"Das Signal bewegt sich! Es ist viel größer und seltsamer als wir alle gedacht haben!"  
+("The signal is moving! It is way bigger and weirder than we all thought!")
+
+
+# Fifth Audio Message (United States)
+<img align=right src="https://github.com/junk-shop/they-are-coming/blob/main/clues/PhoneCall_5_US.png" width="500"/>
+
+  [Download Audio](https://github.com/junk-shop/they-are-coming/blob/main/audio/phone-calls/PhoneCall_5_US.wav?raw=true)
+  ([Listen](https://vocaroo.com/1eQ29VkhQGcA)) |
+  [View Spectrogram](https://github.com/junk-shop/they-are-coming/raw/main/clues/PhoneCall_5_US.png?raw=true)
+
+    May 29th, 9AM PST
+
+"We've got movement on that signal. This thing is bigger and weirder than any of us thought!"  
+Spectrogram shows what appears to be Joshua trees.  
