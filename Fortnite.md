@@ -47,3 +47,11 @@ However, this symbol was also [found](https://github.com/junk-shop/they-are-comi
 <img align=right src="https://static.wikia.nocookie.net/fortnite/images/d/d0/Bearallel_Universe_%28Full_Screen%29_-_Loading_Screen_-_Fortnite.png/revision/latest?cb=20210504230553" height=325px>
 
 In the first week of May, a small update came to Fortnite adding the new Fortnite Crew bonus. Among the update, there was a loading screen called "Bearallel Universe", pictured to the right. It was confirmed to be hinting towards the [June Fortnite Cew bonus, a skin called Mecha Cuddle Master](https://www.epicgames.com/fortnite/en-US/news/mecha-cuddle-master-activates-in-fortnite-crew-for-june). The shows a futuristic city, with a sign that displays a planet with rings, a possibly allusion to [Saturn](https://github.com/junk-shop/they-are-coming/wiki/Saturn6-Theory).
+
+# Something to Think About
+
+With all this info that's been coming out about the ARG, it's hard to justify one given theory. There's about equal amounts of evidence that it both *is* and *isn't* Fortnite. This argument basically boils down to two questions:
+  - If it is for Fortnite, why make it so mysterious? Why flat-out deny involvement?
+  - If it isn't for Fortnite, why make people assume it is for Fortnite?
+
+Until we can get a solid answer for both of these questions, there is no way to tell what's the truth.
