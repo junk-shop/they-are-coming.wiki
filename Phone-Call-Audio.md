@@ -6,6 +6,7 @@ United States: **+1 (575) 291-7617** _(Roswell, New Mexico)_
 United Kingdom: **+44 1722 638030** _(Salisbury, England)_  
 Australia*: **+61 7 3186 1051** _(Brisbane, Queensland)_  
 Germany**<sup>1</sup>: **+49 800 1816543** _(Toll-free number)_
+France: **+33 1 85 14 96 40** _(Paris, France)_
 
 Calling these numbers, pre-recorded audio messages can be heard. These audio messages change on a (mostly) daily basis. The audio messages are usually around 30 seconds long, and contain static sweeps (which conceal symbols that can be viewed in a spectrogram) and short voice-lines. 
 
